@@ -1,0 +1,117 @@
+- generic [ref=e4]:
+  - banner "Header" [ref=e5]:
+    - banner [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - img "info" [ref=e10]
+          - generic [ref=e11]: "Travel Advisory: Passengers are advised to check the latest train running status, platform information, and coach position before commencing their journey."
+        - generic [ref=e15]:
+          - generic [ref=e16]: 16-07-2026 | 09:55:26
+          - generic [ref=e17]:
+            - button "A-" [ref=e18] [cursor=pointer]
+            - button "A" [ref=e19] [cursor=pointer]
+            - button "A+" [ref=e20] [cursor=pointer]
+      - navigation [ref=e21]:
+        - img "Beta" [ref=e22]
+        - img "IRCTC" [ref=e24]
+        - generic [ref=e25]:
+          - generic [ref=e26] [cursor=pointer]: HOME
+          - button "TRAINS" [ref=e27] [cursor=pointer]
+          - button "MEALS" [ref=e28] [cursor=pointer]
+          - button "LOYALTY" [ref=e29] [cursor=pointer]
+          - button "E-WALLET" [ref=e30] [cursor=pointer]
+          - link "ALERTS" [ref=e31] [cursor=pointer]:
+            - /url: /eticket/enquiry/alerts
+          - button "OTHER" [ref=e32] [cursor=pointer]
+          - link "CONTACT US" [ref=e33] [cursor=pointer]:
+            - /url: javascript:void(0)
+        - button "LOGIN" [ref=e36] [cursor=pointer]
+  - generic [ref=e40]:
+    - generic [ref=e44]:
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - combobox "From station" [ref=e50] [cursor=pointer]:
+            - generic [ref=e51]:
+              - generic [ref=e52]: From
+              - generic [ref=e53]: Select Source
+            - button "Swap stations" [ref=e54]:
+              - img "swap" [ref=e55]
+          - combobox "To station" [ref=e57] [cursor=pointer]:
+            - generic [ref=e58]:
+              - generic [ref=e59]: To
+              - generic [ref=e60]: Select Destination
+          - button "Select travel date" [ref=e62] [cursor=pointer]:
+            - generic [ref=e63]:
+              - generic [ref=e64]: Date
+              - generic [ref=e65]: 16 Jul 2026
+        - generic [ref=e66]:
+          - combobox "Quota" [ref=e68] [cursor=pointer]:
+            - generic [ref=e71]: 
+          - combobox "Concession" [ref=e73] [cursor=pointer]:
+            - generic [ref=e76]: 
+          - button "Search Trains" [ref=e78] [cursor=pointer]
+      - generic [ref=e80]:
+        - button "Check PNR Status Check your PNR" [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: Check PNR Status
+            - generic [ref=e85]: Check your PNR
+        - button "Train Schedule Check your train schedule" [ref=e87] [cursor=pointer]:
+          - generic [ref=e88]:
+            - generic [ref=e89]: Train Schedule
+            - generic [ref=e90]: Check your train schedule
+    - img "QR Code" [ref=e92]
+  - generic [ref=e94]:
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]: IRCTC Trains
+        - generic [ref=e101]: General Information
+        - generic [ref=e105]: Important Information
+        - generic [ref=e109]: Agents
+        - generic [ref=e113]: Enquiries
+      - generic [ref=e117]:
+        - generic [ref=e118]: How To
+        - generic [ref=e122]: IRCTC Official App
+        - generic [ref=e126]: Advertise with us
+        - generic [ref=e130]: Refund Rules
+        - generic [ref=e134]: Person With Disability Facilities
+      - generic [ref=e138]:
+        - generic [ref=e139]: E-Wallet
+        - generic [ref=e143]: IRCTC Co-branded Card Benefits
+        - generic [ref=e147]: IRCTC-iPAY Payment Gateway
+        - generic [ref=e151]: DMRC Ticket Booking at IRCTC
+        - generic [ref=e155]: For Newly Migrated Agents
+      - generic [ref=e159]:
+        - generic [ref=e160]: About us
+        - generic [ref=e164]: IRCTC Zone
+        - generic [ref=e168]: Mobile Zone
+        - generic [ref=e172]: Policies
+        - generic [ref=e176]: Ask Disha ChatBot
+      - generic [ref=e180]:
+        - generic [ref=e181]: Help & Support
+        - generic [ref=e185]: E-Pantry
+    - generic [ref=e189]:
+      - generic [ref=e190]: Copyright © 2026 - www.irctc.co.in. All Rights Reserved
+      - link "Compatible Browsers link opens a new window" [ref=e191] [cursor=pointer]:
+        - /url: http://contents.irctc.co.in/en/BetaSiteCompatibleBrowser.html
+        - text: Compatible Browsers
+    - generic [ref=e192]:
+      - generic [ref=e193]:
+        - img "CRIS logo" [ref=e194]
+        - link "Designed & hosted by CRIS" [ref=e195] [cursor=pointer]:
+          - /url: https://cris.org.in/
+      - generic [ref=e196]:
+        - generic [ref=e197]: Follow Us
+        - link "I.R.C.T.C. Official Facebook page opens in a new window" [ref=e198] [cursor=pointer]:
+          - /url: https://www.facebook.com/IRCTCofficial/
+          - generic [ref=e199]: 
+        - link "I.R.C.T.C. Official LinkedIn page opens in a new window" [ref=e200] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/irctcofficial
+          - generic [ref=e201]: 
+        - link "I.R.C.T.C. Official Instagram page opens in a new window" [ref=e202] [cursor=pointer]:
+          - /url: https://instagram.com/irctc.official?igshid=yyg5byow704l
+          - generic [ref=e203]: 
+        - link "I.R.C.T.C. Official X page opens in a new window" [ref=e204] [cursor=pointer]:
+          - /url: https://twitter.com/IRCTCofficial
+        - link "I.R.C.T.C. Official YouTube page opens in a new window" [ref=e206] [cursor=pointer]:
+          - /url: https://youtube.com/c/IRCTCOFFICIAL
+          - generic [ref=e207]: 
